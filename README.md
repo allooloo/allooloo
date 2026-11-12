@@ -2,9 +2,11 @@
 
 AI agent products for financial services. Allooloo runs the zones of record — the datasets agents at banks, brokerages and AI labs read when they have to show where a fact came from. Where agents read the market.
 
-## Two products, live
+## The doors, live
 
-**get_issuer** — the capital markets issuer record. Every listed company on twelve exchanges, every field sourced and read-dated, served in the issuer's own jurisdiction, callable by any agent over the Model Context Protocol (MCP) and the Agent-to-Agent protocol (A2A).
+FOR DESKS `get_issuer` · `get_orderability` · `get_target_market` · `get_as_of` · `get_filings` · `get_ticker` · `get_auditor` · `get_research`
+
+**get_issuer** — the capital markets issuer record. Every listed company in every market on the roster, every field sourced and read-dated, served in the issuer's own jurisdiction, callable by any agent over the Model Context Protocol (MCP) and the Agent-to-Agent protocol (A2A).
 
 Door: `https://mcp.getissuer.ai/mcp` · Page: https://getissuer.ai
 
@@ -12,19 +14,24 @@ Door: `https://mcp.getissuer.ai/mcp` · Page: https://getissuer.ai
 
 Door: `https://mcp.issuerwire.ai/mcp` · Page: https://issuerwire.ai
 
-## The record, as of 2026-10-22
+**get_research** — Data Research. One research page per listed company on the record, written from the signed record, with its as-of date and its receipt. The first line of every research page: "the record's research on the issuer — no analyst, no rating, no view."
+
+Door and page store: https://getresearch.ai (`https://mcp.getresearch.ai/mcp`; `get_research` is also on `https://mcp.getissuer.ai/mcp`) · Shelf page: https://data-equityresearch.ai
+
+Forwards (301, whole zone): getresearch.io · get-research.ai · get-research.com · get-research.org · get-research.io → getresearch.ai; data-equityresearch.com · data-equityresearch.org · data-equityresearch.io · dataequityresearch.ai · dataequityresearch.com · dataequityresearch.org · dataequityresearch.io → data-equityresearch.ai.
+
+Router 0.27.0 (`get_research` on the tool list since 0.26.0) · estate build 2026-11-11.1 or later.
+
+## The record
 
 | | |
 |---|---|
-| Markets | 12 — Canada · United States · United Kingdom · Germany · France · Netherlands · Switzerland · Australia · Singapore · Japan · Korea · Hong Kong |
-| Listed issuers on get_issuer | 31,282 |
-| Disclosure events, dated and sourced | 2,576,082 |
-| Issuers on Issuerwire | 26,367 |
-| Signed Issuerwire rows | 1,245,839 |
-| Cadence | nightly, seven nights a week, after each market's close |
+| Markets | the roster of record: `list_nodes` on `https://mcp.getissuer.ai/mcp` |
+| Counts | read from the record: https://getissuer.ai · https://issuerwire.ai/facts.json · https://getresearch.ai/facts.json |
+| Cadence | every week, after the Friday close — every market, Canada and Issuerwire on the same schedule |
 | Residency | Microsoft Azure, one region per market, in-country; locked second copy on Amazon Web Services |
 
-Counts move every night. The live figures are at https://getissuer.ai and https://issuerwire.ai/facts.json. Public-record only. No prices, no quotes, no licensed market data.
+Counts move every week, after the Friday close. The live figures are at https://getissuer.ai and https://issuerwire.ai/facts.json. Public-record only. No prices, no quotes, no licensed market data.
 
 ## The duty it serves
 
@@ -38,7 +45,7 @@ One record, twelve names for the same duty: Know Your Product (KYP) in Canada, R
 
 MCP — how an agent calls the record. A2A — how agents hand off. x402 — how they pay per read.
 
-Registry: `io.github.allooloo/cm-kg` · `io.github.allooloo/issuerwire`
+Registry: `io.github.allooloo/cm-kg` · `io.github.allooloo/issuerwire` · `io.github.allooloo/getresearch`
 
 ## Repositories
 
