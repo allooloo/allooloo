@@ -19,6 +19,7 @@ The issuer, its disclosures and whether it may be ordered, for every listed comp
 - `get_ticker` — The listed company behind a ticker. MCP `https://mcp.getticker.ai/mcp`
 - `get_auditor` — The auditor of a listed company and every dated change. MCP `https://mcp.getauditor.ai/mcp`
 - `get_research` — The research page of a listed company, written from the signed record. MCP `https://mcp.getresearch.ai/mcp`
+- [`get_counterparty`](https://github.com/allooloo/getcounterparty) — The regulator's record of every licensed capital markets firm, read by any agent in one call. MCP `https://mcp.getcounterparty.ai/mcp`
 
 ## How an agent pays per call
 
@@ -31,6 +32,7 @@ PayGo on x402, per call, in USDC or Open USD on Base. A call is paid only when i
 ## Repositories
 
 - **allooloo-agents** — Agent tools and SDKs for AI-Agent-ready capital markets data
+- **[getcounterparty](https://github.com/allooloo/getcounterparty)** — get_counterparty, the Counterparty MCP: the regulator's record of licensed capital markets firms.
 - **rco-records** — RCO-10060 — the signed receipt of a cleared read. Receipt v1 spec + reference verify().
 - **cm-kg** — the Capital Markets Knowledge Graph (code only)
 - **cm-record** — the Capital Markets Record object standard: schema, signing, versioning, resolver
