@@ -36,15 +36,15 @@ To know the product, know its market. The Book of Markets is the neutral, canoni
 
 Each product is called over the Model Context Protocol (MCP) at the address beside it.
 
-- `get_issuer` — The signed record of a listed company. MCP `https://mcp.getissuer.ai/mcp`
-- `get_issuer_news` — Dated news of listed companies, each line with its source. MCP `https://mcp.getissuernews.ai/mcp`
-- `get_orderability` — Whether a listed security may be ordered for a category of client. MCP `https://mcp.getorderability.ai/mcp`
-- `get_target_market` — The manufacturer's target market statement for a security. MCP `https://mcp.gettargetmarket.ai/mcp`
-- `get_as_of` — The record of a listed company as it stood on a date. MCP `https://mcp.getasof.ai/mcp`
-- `get_filings` — The disclosures of a listed company in a date range. MCP `https://mcp.getfilings.ai/mcp`
-- `get_ticker` — The listed company behind a ticker. MCP `https://mcp.getticker.ai/mcp`
-- `get_auditor` — The auditor of a listed company and every dated change. MCP `https://mcp.getauditor.ai/mcp`
-- `get_research` — The research page of a listed company, written from the signed record. MCP `https://mcp.getresearch.ai/mcp`
+- [`get_issuer`](https://github.com/allooloo/getissuer) — The signed record of a listed company. MCP `https://mcp.getissuer.ai/mcp`
+- [`get_issuer_news`](https://github.com/allooloo/getissuernews) — Dated news of listed companies, each line with its source. MCP `https://mcp.getissuernews.ai/mcp`
+- [`get_orderability`](https://getorderability.ai/) — Whether a listed security may be ordered for a category of client. MCP `https://mcp.getorderability.ai/mcp`
+- [`get_target_market`](https://gettargetmarket.ai/) — The manufacturer's target market statement for a security. MCP `https://mcp.gettargetmarket.ai/mcp`
+- [`get_as_of`](https://getasof.ai/) — The record of a listed company as it stood on a date. MCP `https://mcp.getasof.ai/mcp`
+- [`get_filings`](https://getfilings.ai/) — The disclosures of a listed company in a date range. MCP `https://mcp.getfilings.ai/mcp`
+- [`get_ticker`](https://getticker.ai/) — The listed company behind a ticker. MCP `https://mcp.getticker.ai/mcp`
+- [`get_auditor`](https://getauditor.ai/) — The auditor of a listed company and every dated change. MCP `https://mcp.getauditor.ai/mcp`
+- [`get_research`](https://github.com/allooloo/getresearch) — The research page of a listed company, written from the signed record. MCP `https://mcp.getresearch.ai/mcp`
 - [`get_counterparty`](https://github.com/allooloo/getcounterparty) — The regulator's record of every licensed capital markets firm, read by any agent in one call. MCP `https://mcp.getcounterparty.ai/mcp`
 
 ## How an agent pays per call
