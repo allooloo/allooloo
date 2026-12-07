@@ -72,4 +72,4 @@ PayGo on x402, per call, in USDC or Open USD on Base. A call is paid only when i
 
 Looky-loo.ai, and gain the edge.
 
-Allooloo Technologies Corp. · © 2027 · Contact Matthew Keddy, CEO · mk@allooloo.io · +1 647 237 7744 · [LinkedIn](https://www.linkedin.com/company/allooloo-technologies-corp/) · [X](https://x.com/allooloo_ai)
+Allooloo Technologies Corp. · © 2027 · Contact [Matthew Keddy](https://matthewkeddy.ai/), CEO · [mk@allooloo.io](mailto:mk@allooloo.io) · +1 647 237 7744 · [LinkedIn](https://www.linkedin.com/company/allooloo-technologies-corp/) · [X](https://x.com/allooloo_ai)
