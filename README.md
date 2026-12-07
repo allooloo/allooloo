@@ -6,7 +6,7 @@ Live · Global hyperscaler secure · 24 Azure locations · 20 AWS standby · Mic
 
 ## What we make
 
-Allooloo makes Info-sets for the AI agents of capital markets participants in 34 countries. Refinery-grade Info-sets: every fact sourced, dated and signed, with a receipt for every read.
+Allooloo makes Info-sets for the AI agents of capital markets participants in 34 countries. Refinery-grade Info-sets: every fact sourced, dated and signed, with receipts on cleared reads.
 
 ## Our customers
 
