@@ -55,6 +55,7 @@ PayGo on x402, per call, in USDC or Open USD on Base. A call is paid only when i
 - **allooloo-agents** — Agent tools and SDKs for AI-Agent-ready capital markets data
 - **[getcounterparty](https://github.com/allooloo/getcounterparty)** — get_counterparty, the Counterparty MCP: the regulator's record of licensed capital markets firms.
 - **[getresearch](https://github.com/allooloo/getresearch)** — get_research: 38,000+ research pages on listed companies in 34 countries, written from the signed record. One page per company, one MCP call per read.
+- **[getissuernews](https://github.com/allooloo/getissuernews)** — get_issuer_news: 3.1 million dated disclosures from listed companies in 24 countries, 2021 to 2026. Each line with its source.
 - **rco-records** — RCO-10060 — the signed receipt of a cleared read. Receipt v1 spec + reference verify().
 - **cm-kg** — the Capital Markets Knowledge Graph (code only)
 - **cm-record** — the Capital Markets Record object standard: schema, signing, versioning, resolver
