@@ -51,6 +51,7 @@ PayGo on x402, per call, in USDC or Open USD on Base. A call is paid only when i
 ## Repositories
 
 - **[book-of-markets](https://github.com/allooloo/book-of-markets)** — Book of Markets: the neutral, canonical Info-set for capital markets AI Agents. One page per market, 34 countries. Position paper and index. MIT licence.
+- **[getissuer](https://github.com/allooloo/getissuer)** — get_issuer: the signed record of 41,000+ listed companies in 34 countries, five years deep. One page per company, one MCP call per read.
 - **allooloo-agents** — Agent tools and SDKs for AI-Agent-ready capital markets data
 - **[getcounterparty](https://github.com/allooloo/getcounterparty)** — get_counterparty, the Counterparty MCP: the regulator's record of licensed capital markets firms.
 - **rco-records** — RCO-10060 — the signed receipt of a cleared read. Receipt v1 spec + reference verify().
