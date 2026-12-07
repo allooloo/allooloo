@@ -25,6 +25,13 @@ To know the product, know its market. The Book of Markets is the neutral, canoni
 
 [Paper](https://bookofmarkets.org/) · [Market pages](https://bookofmarkets.ai/) · [Repository](https://github.com/allooloo/book-of-markets) · [DOI 10.5281/zenodo.24909963](https://doi.org/10.5281/zenodo.24909963)
 
+## The four main addresses for AI agents
+
+- [get_issuer](https://github.com/allooloo/getissuer): the signed record of 41,000+ listed companies in 34 countries. MCP https://mcp.getissuer.ai/mcp
+- [get_counterparty](https://github.com/allooloo/getcounterparty): the regulator's record of 84,000+ licensed capital markets firms in 34 countries. MCP https://mcp.getcounterparty.ai/mcp
+- [get_research](https://github.com/allooloo/getresearch): 38,000+ research pages on listed companies, written from the signed record. MCP https://mcp.getresearch.ai/mcp
+- [get_issuer_news](https://github.com/allooloo/getissuernews): 3.1 million dated disclosures from listed companies in 24 countries. MCP https://mcp.getissuernews.ai/mcp
+
 ## The products
 
 Each product is called over the Model Context Protocol (MCP) at the address beside it.
