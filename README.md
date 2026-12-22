@@ -46,6 +46,7 @@ Each product is called over the Model Context Protocol (MCP) at the address besi
 - [`get_auditor`](https://getauditor.ai/) — The auditor of a listed company and every dated change. MCP `https://mcp.getauditor.ai/mcp`
 - [`get_research`](https://github.com/allooloo/getresearch) — The research page of a listed company, written from the signed record. MCP `https://mcp.getresearch.ai/mcp`
 - [`get_counterparty`](https://github.com/allooloo/getcounterparty) — The regulator's record of every licensed capital markets firm, read by any agent in one call. MCP `https://mcp.getcounterparty.ai/mcp`
+- [`firiosi`](https://firiosi.ai/) — An agentic product for fund managers: info-sets from 34 countries for your teams and your AI agents. A firiosi licence is required. MCP `https://mcp.firiosi.ai/mcp`
 
 ## How an agent pays per call
 
