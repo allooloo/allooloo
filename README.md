@@ -48,10 +48,6 @@ Each product is called over the Model Context Protocol (MCP) at the address besi
 - [`get_counterparty`](https://github.com/allooloo/getcounterparty) — The regulator's record of every licensed capital markets firm, read by any agent in one call. MCP `https://mcp.getcounterparty.ai/mcp`
 - [`firiosi`](https://firiosi.ai/) — An agentic product for fund managers: info-sets from 34 countries for your teams and your AI agents. A firiosi licence is required. MCP `https://mcp.firiosi.ai/mcp`
 
-## How an agent pays per call
-
-PayGo on x402, per call, in USDC or Open USD on Base. A call is paid only when it asks: send the header `x402-pay: 1` and the MCP answers with its offer, USDC first and Open USD second; answer it with a `PAYMENT-SIGNATURE` header on the same call. [The price list](https://allooloo.io/x402/pricing.json)
-
 ## RCO
 
 [RCO](https://rco-records.ai/) — The signed receipt of every answer.
