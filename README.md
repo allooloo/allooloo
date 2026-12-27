@@ -61,7 +61,7 @@ Each product is called over the Model Context Protocol (MCP) at the address besi
 - **[getresearch](https://github.com/allooloo/getresearch)** — get_research: 38,000+ research pages on listed companies in 34 countries, written from the signed record. One page per company, one MCP call per read.
 - **[getissuernews](https://github.com/allooloo/getissuernews)** — get_issuer_news: 3.1 million dated disclosures from listed companies in 24 countries, 2021 to 2026. Each line with its source.
 - **rco-records** — RCO-10060 — the signed receipt of a cleared read. Receipt v1 spec + reference verify().
-- **cm-kg** — the Capital Markets Knowledge Graph (code only)
+- **cm-kg** — the record of listed companies by market (code only)
 - **cm-record** — the Capital Markets Record object standard: schema, signing, versioning, resolver
 - **acm-68000** — ACM-68000 — the clearance rule reference and signal vocabulary (ACM-200 · ACM-403 · ACM-404 · ACM-451).
 - **sm-eco-10060** — SM-ECO-10060 — the jurisdiction binding of a signed capital-product record and the market chapter (the Book of Markets).
